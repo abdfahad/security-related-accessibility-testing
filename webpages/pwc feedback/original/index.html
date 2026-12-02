@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Northstar Workspace account security settings demonstration with a password update form.">
+  <title>Change password | Northstar Workspace</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-content">
+      <a class="brand" href="#top" aria-label="Northstar Workspace, back to top">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 44 44" focusable="false"><path d="M22 4 27.4 16.6 40 22 27.4 27.4 22 40 16.6 27.4 4 22 16.6 16.6Z" fill="currentColor"/><circle cx="22" cy="22" r="5.2" fill="#fff"/></svg>
+        </span>
+        <span class="brand-wordmark">northstar<span class="brand-dot">.</span></span>
+      </a>
+      <nav class="header-nav" aria-label="Top navigation">
+        <a href="#security">Account</a>
+        <a href="#preferences">Preferences</a>
+        <a href="#support">Help center</a>
+      </nav>
+      <div class="header-account" aria-label="Demo account: Alex Morgan">
+        <span class="account-avatar" aria-hidden="true">AM</span>
+        <span class="account-label">Alex Morgan</span>
+        <span class="account-chevron" aria-hidden="true">⌄</span>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-intro">
+      <div class="container">
+        <nav aria-label="Breadcrumb" class="breadcrumb">
+          <a href="#top">Workspace</a><span aria-hidden="true">/</span><a href="#security">Settings</a><span aria-hidden="true">/</span><span aria-current="page">Security</span>
+        </nav>
+        <div class="page-intro-content">
+          <div>
+            <span class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> YOUR ACCOUNT, YOUR CONTROL</span>
+            <h1>Account settings</h1>
+            <p>Manage the details that keep your Northstar workspace running smoothly.</p>
+          </div>
+          <div class="intro-graphic" aria-hidden="true">
+            <div class="graphic-circle"></div>
+            <svg viewBox="0 0 100 100"><path d="M50 13 81 25v24c0 23-12 35-31 41C31 84 19 72 19 49V25l31-12Z" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round"/><path d="m35 49 10 11 21-22" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container settings-layout">
+      <aside class="settings-sidebar" aria-label="Account settings sections">
+        <div class="sidebar-profile">
+          <span class="profile-avatar" aria-hidden="true">AM</span>
+          <div class="profile-details">
+            <strong>Alex Morgan</strong>
+            <span>alex@example.com</span>
+          </div>
+        </div>
+        <h2 class="sidebar-heading">SETTINGS</h2>
+        <nav aria-label="Settings navigation">
+          <ul class="side-links">
+            <li><a class="side-link current" href="#security" aria-current="location"><span class="side-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span> Password &amp; security</a></li>
+            <li><a class="side-link" href="#preferences"><span class="side-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2"/><circle cx="16" cy="12" r="2"/><circle cx="11" cy="18" r="2"/></svg></span> Preferences</a></li>
+            <li><a class="side-link" href="#support"><span class="side-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 0 1 6 1c0 2-3 2-3 4m0 3v.2"/></svg></span> Help &amp; support</a></li>
+          </ul>
+        </nav>
+        <div class="sidebar-tip">
+          <span class="sidebar-tip-icon" aria-hidden="true">✦</span>
+          <strong>A little peace of mind.</strong>
+          <p>Keeping your password unique is one of the simplest ways to protect your work.</p>
+        </div>
+      </aside>
+
+      <div class="settings-content">
+        <section id="security" aria-labelledby="security-heading">
+          <div class="section-header">
+            <div>
+              <span class="section-kicker">ACCOUNT PROTECTION</span>
+              <h2 id="security-heading">Password &amp; security</h2>
+              <p>Make sure only you can access your workspace.</p>
+            </div>
+            <span class="security-emblem" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m12 2 8 4v5c0 5-3 8.5-8 11-5-2.5-8-6-8-11V6l8-4Z"/><path d="m9 12 2 2 4-4"/></svg></span>
+          </div>
+
+          <div class="notice-card">
+            <span class="notice-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 10v6m0-10v.5"/></svg></span>
+            <div>
+              <strong>It's a good habit to update your password regularly.</strong>
+              <p>Choose a password you don't use anywhere else, and avoid sharing it with others.</p>
+            </div>
+          </div>
+
+          <div class="form-card">
+            <div class="card-heading">
+              <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span>
+              <div>
+                <h3>Change password</h3>
+                <p>Enter your current password, then choose a new one.</p>
+              </div>
+            </div>
+
+            <form id="password-change-form" autocomplete="off">
+              <div class="form-body">
+                <div class="form-field">
+                  <label for="current-password">Current password <span class="required" aria-hidden="true">*</span></label>
+                  <div class="password-input-wrap">
+                    <input id="current-password" name="current-password" type="password" autocomplete="off" placeholder="Enter your current password" required>
+                    <button type="button" class="password-toggle" data-toggle="current-password" aria-label="Show current password" aria-pressed="false">Show</button>
+                  </div>
+                </div>
+                <div class="form-divider" role="presentation"></div>
+                <div class="form-field">
+                  <label for="new-password">New password <span class="required" aria-hidden="true">*</span></label>
+                  <div class="password-input-wrap">
+                    <input id="new-password" name="new-password" type="password" autocomplete="new-password" minlength="8" maxlength="128" aria-describedby="new-password-help" placeholder="Create a new password" required>
+                    <button type="button" class="password-toggle" data-toggle="new-password" aria-label="Show new password" aria-pressed="false">Show</button>
+                  </div>
+                  <p class="field-hint" id="new-password-help">Use at least 8 characters. A longer, unique password is recommended.</p>
+                </div>
+                <div class="form-field">
+                  <label for="confirm-password">Confirm new password <span class="required" aria-hidden="true">*</span></label>
+                  <div class="password-input-wrap">
+                    <input id="confirm-password" name="confirm-password" type="password" autocomplete="new-password" minlength="8" maxlength="128" aria-describedby="confirmation-error" placeholder="Re-enter your new password" required>
+                    <button type="button" class="password-toggle" data-toggle="confirm-password" aria-label="Show confirm new password" aria-pressed="false">Show</button>
+                  </div>
+                  <p class="field-error" id="confirmation-error" hidden role="alert">The passwords do not match.</p>
+                </div>
+              </div>
+              <div class="form-actions">
+                <p><span class="required" aria-hidden="true">*</span> Required field</p>
+                <button class="primary-button" type="submit">Update password <span aria-hidden="true">→</span></button>
+              </div>
+            </form>
+          </div>
+
+          <div class="security-guidance">
+            <div class="guidance-head">
+              <span class="guidance-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Zm-9 9 9 5 9-5M3 16l9 5 9-5"/></svg></span>
+              <div>
+                <h3>Make your account more secure</h3>
+                <p>Simple tips for keeping your workspace safe.</p>
+              </div>
+            </div>
+            <ul class="tips-list">
+              <li><span aria-hidden="true">✓</span> Use a different password for each of your accounts.</li>
+              <li><span aria-hidden="true">✓</span> Avoid using names, birthdays, or common phrases.</li>
+              <li><span aria-hidden="true">✓</span> Consider using a trusted password manager.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section id="preferences" class="secondary-section" aria-labelledby="preferences-heading">
+          <span class="section-kicker">PERSONALIZE YOUR EXPERIENCE</span>
+          <h2 id="preferences-heading">Preferences</h2>
+          <p>Stay in control of how you use your workspace. More settings are available in the full Northstar experience.</p>
+          <div class="simple-card">
+            <span class="simple-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/><circle cx="9" cy="7" r="2"/><circle cx="16" cy="12" r="2"/><circle cx="11" cy="17" r="2"/></svg></span>
+            <div><h3>Workspace preferences</h3><p>Customize your language, notification preferences, and display choices in your account.</p></div>
+          </div>
+        </section>
+
+        <section id="support" class="secondary-section support-section" aria-labelledby="support-heading">
+          <span class="section-kicker">WE'RE HERE TO HELP</span>
+          <h2 id="support-heading">Need a hand?</h2>
+          <p>For account security questions, review the guidance above or read about how this demonstration works.</p>
+          <button type="button" class="text-button" data-open-info="about-dialog">About this demonstration <span aria-hidden="true">↗</span></button>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div class="footer-brand-block">
+        <span class="footer-brand">northstar<span>.</span></span>
+        <p>A fictional workspace for accessibility research.</p>
+      </div>
+      <nav aria-label="Footer navigation" class="footer-links">
+        <button type="button" data-open-info="privacy-dialog">Privacy</button>
+        <button type="button" data-open-info="terms-dialog">Terms</button>
+        <a href="#support">Support</a>
+        <a href="#top">Back to top</a>
+      </nav>
+      <p class="footer-copyright">© 2026 Northstar Demo. Research prototype only.</p>
+    </div>
+  </footer>
+
+  <dialog id="success-dialog" class="success-dialog" aria-labelledby="success-title" aria-describedby="success-description">
+    <div class="success-top">
+      <span class="success-icon" aria-hidden="true">
+        <svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="32" fill="none" stroke="currentColor" stroke-width="3"/><path d="m25 40 10 10 20-22" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+      <span class="success-eyebrow">ALL SET</span>
+      <h2 id="success-title">Password updated!</h2>
+      <p id="success-description">Your password has been changed successfully.</p>
+    </div>
+    <div class="success-bottom">
+      <p>You can continue using your Northstar workspace.</p>
+      <button type="button" class="success-done" id="success-done">Done <span aria-hidden="true">→</span></button>
+    </div>
+  </dialog>
+
+  <dialog class="info-dialog" id="about-dialog" aria-labelledby="about-title">
+    <div class="info-dialog-inner">
+      <div class="info-dialog-header"><h2 id="about-title">About this demonstration</h2><button type="button" class="icon-close" data-close-info aria-label="Close about dialog">×</button></div>
+      <p>This is a standalone research prototype of an account settings page. It demonstrates the interface of a password update process.</p>
+      <p><strong>No password is actually changed.</strong> No server request is made, and passwords are not stored or transmitted. Any non-empty current password is accepted for this demonstration.</p>
+      <button type="button" class="dialog-action" data-close-info>Close</button>
+    </div>
+  </dialog>
+  <dialog class="info-dialog" id="privacy-dialog" aria-labelledby="privacy-title">
+    <div class="info-dialog-inner">
+      <div class="info-dialog-header"><h2 id="privacy-title">Privacy notice</h2><button type="button" class="icon-close" data-close-info aria-label="Close privacy notice">×</button></div>
+      <p>This local research demonstration does not send form values to a server or save passwords in browser storage.</p>
+      <p>The example account name and email address shown on this page are fictional.</p>
+      <button type="button" class="dialog-action" data-close-info>Close</button>
+    </div>
+  </dialog>
+  <dialog class="info-dialog" id="terms-dialog" aria-labelledby="terms-title">
+    <div class="info-dialog-inner">
+      <div class="info-dialog-header"><h2 id="terms-title">Terms of use</h2><button type="button" class="icon-close" data-close-info aria-label="Close terms of use">×</button></div>
+      <p>Northstar Workspace is a fictional product used to demonstrate web accessibility testing. The page is intended for research and experimentation, not for creating or managing real accounts.</p>
+      <button type="button" class="dialog-action" data-close-info>Close</button>
+    </div>
+  </dialog>
+</body>
+</html>

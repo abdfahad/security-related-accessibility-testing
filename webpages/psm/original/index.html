@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Create a demo Northstar Workspace account with a password strength meter.">
+  <title>Create your account | Northstar Workspace</title>
+  <link rel="stylesheet" href="styles.css">
+  <!-- Pinned library version. Password analysis runs locally in the browser. -->
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/zxcvbn/4.4.2/zxcvbn.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Northstar Workspace, back to top">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 44 44" role="presentation" focusable="false">
+            <path d="M22 4 27.4 16.6 40 22 27.4 27.4 22 40 16.6 27.4 4 22 16.6 16.6Z" fill="currentColor"/>
+            <circle cx="22" cy="22" r="5.2" fill="#fff"/>
+          </svg>
+        </span>
+        <span class="brand-name">northstar<span class="brand-period">.</span></span>
+      </a>
+      <nav aria-label="Main navigation">
+        <ul class="navigation-list">
+          <li><a href="#features">Why Northstar</a></li>
+          <li><a href="#how-it-works">How it works</a></li>
+          <li><a class="nav-cta" href="#signup">Get started</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container signup-layout">
+      <section class="intro-panel" aria-labelledby="welcome-title">
+        <div class="intro-sticky">
+          <span class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> YOUR WORK, BETTER TOGETHER</span>
+          <h1 id="welcome-title">Make room for your <em>best work.</em></h1>
+          <p class="intro-lead">Plan projects, share ideas, and keep your team moving in one calm, organized workspace.</p>
+
+          <div class="visual-card" aria-hidden="true">
+            <div class="visual-topline"><span class="visual-dot"></span><span class="visual-dot"></span><span class="visual-dot"></span><span class="visual-topline-name">Project overview</span></div>
+            <div class="visual-body">
+              <div class="visual-kicker">THIS WEEK</div>
+              <div class="visual-heading">Everything's coming together.</div>
+              <div class="visual-row"><span class="visual-round visual-blue"></span><span class="visual-stripe visual-stripe-long"></span><span class="visual-tick">✓</span></div>
+              <div class="visual-row"><span class="visual-round visual-peach"></span><span class="visual-stripe"></span><span class="visual-tick">✓</span></div>
+              <div class="visual-row"><span class="visual-round visual-lilac"></span><span class="visual-stripe visual-stripe-medium"></span><span class="visual-tick">✓</span></div>
+              <div class="visual-progress"><span></span></div>
+            </div>
+            <div class="visual-float"><span class="float-symbol">✦</span><span>One less thing to worry about.</span></div>
+          </div>
+
+          <div class="trust-note">
+            <span class="trust-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="m12 3 8 4v5c0 5.1-3.1 8.1-8 9-4.9-.9-8-3.9-8-9V7l8-4Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <p>Build better habits from day one. Set a strong, unique password to protect your workspace.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="signup" class="form-card" aria-labelledby="signup-title">
+        <div class="form-heading">
+          <span class="step-label">LET'S GET YOU SET UP</span>
+          <h2 id="signup-title">Create your account</h2>
+          <p>It's free to get started. Fields marked <span class="required-star" aria-label="required">*</span> are required.</p>
+        </div>
+
+        <form id="signup-form" autocomplete="on">
+          <fieldset class="form-section">
+            <legend class="section-legend">Your details</legend>
+            <div class="form-grid">
+              <div class="field">
+                <label for="first-name">First name <span class="required-star" aria-hidden="true">*</span></label>
+                <input id="first-name" name="given-name" type="text" autocomplete="given-name" placeholder="e.g. Alex" maxlength="60" required>
+              </div>
+              <div class="field">
+                <label for="last-name">Last name <span class="required-star" aria-hidden="true">*</span></label>
+                <input id="last-name" name="family-name" type="text" autocomplete="family-name" placeholder="e.g. Morgan" maxlength="60" required>
+              </div>
+              <div class="field full-width">
+                <label for="email">Work email <span class="required-star" aria-hidden="true">*</span></label>
+                <input id="email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="alex@example.com" maxlength="254" required>
+              </div>
+              <div class="field">
+                <label for="organization">Organization <span class="optional">Optional</span></label>
+                <input id="organization" name="organization" type="text" autocomplete="organization" placeholder="Company or university" maxlength="100">
+              </div>
+              <div class="field">
+                <label for="phone">Phone number <span class="optional">Optional</span></label>
+                <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+1 555 000 0000" maxlength="30">
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="form-section password-section">
+            <legend class="section-legend">Secure your account</legend>
+
+            <div class="field">
+              <label for="password">Password <span class="required-star" aria-hidden="true">*</span></label>
+              <div class="password-control">
+                <input id="password" name="new-password" type="password" autocomplete="new-password" minlength="8" maxlength="128" aria-describedby="password-help strength-status strength-advice" placeholder="Create a password" required>
+                <button class="visibility-toggle" type="button" data-toggle-password="password" aria-label="Show password" aria-pressed="false">Show</button>
+              </div>
+              <p id="password-help" class="helper">Use at least 8 characters. A longer, unique password is best.</p>
+            </div>
+
+            <div id="strength-panel" class="strength-panel">
+              <div class="strength-topline">
+                <span class="meter-caption">Password strength</span>
+                <output id="strength-status" for="password" role="status" aria-live="polite" aria-atomic="true">Not evaluated</output>
+              </div>
+              <div class="strength-bars" aria-hidden="true">
+                <span class="strength-bar"></span>
+                <span class="strength-bar"></span>
+                <span class="strength-bar"></span>
+                <span class="strength-bar"></span>
+                <span class="strength-bar"></span>
+              </div>
+              <p id="strength-advice" class="strength-advice">Start typing to check how difficult your password may be to guess.</p>
+            </div>
+
+            <div class="field confirm-field">
+              <label for="confirm-password">Confirm password <span class="required-star" aria-hidden="true">*</span></label>
+              <div class="password-control">
+                <input id="confirm-password" name="confirm-password" type="password" autocomplete="new-password" minlength="8" maxlength="128" aria-describedby="confirm-error" placeholder="Re-enter your password" required>
+                <button class="visibility-toggle" type="button" data-toggle-password="confirm-password" aria-label="Show confirm password" aria-pressed="false">Show</button>
+              </div>
+              <p id="confirm-error" class="field-error" hidden>Passwords do not match.</p>
+            </div>
+          </fieldset>
+
+          <div class="agreements">
+            <div class="checkbox-line">
+              <input type="checkbox" id="agree" name="agree" required>
+              <label for="agree">I agree to the <button type="button" class="inline-link" data-open-dialog="terms-dialog">Terms of Service</button> and <button type="button" class="inline-link" data-open-dialog="privacy-dialog">Privacy Notice</button>. <span class="required-star" aria-hidden="true">*</span></label>
+            </div>
+            <div class="checkbox-line">
+              <input type="checkbox" id="updates" name="updates">
+              <label for="updates">Send me occasional product news and helpful tips. <span class="optional">Optional</span></label>
+            </div>
+          </div>
+
+          <button class="submit-button" type="submit">Create account <span aria-hidden="true">→</span></button>
+          <p class="demo-note"><span aria-hidden="true">ⓘ</span> Research demonstration only. No real account is created and no information is sent to a server.</p>
+        </form>
+      </section>
+    </div>
+
+    <section id="features" class="features-section" aria-labelledby="features-title">
+      <div class="container">
+        <div class="section-heading">
+          <span class="step-label">WHY NORTHSTAR</span>
+          <h2 id="features-title">Less busywork. More progress.</h2>
+          <p>Everything you need to take ideas from the first conversation to the finish line.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">✦</span>
+            <h3>Stay organized</h3>
+            <p>Bring tasks, notes, and priorities into one easy-to-follow view.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">↗</span>
+            <h3>Keep momentum</h3>
+            <p>See what's next and spend less time hunting for updates.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon" aria-hidden="true">◎</span>
+            <h3>Work together</h3>
+            <p>Give everyone a shared place to plan and make progress.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="how-it-works" class="how-section" aria-labelledby="how-title">
+      <div class="container how-inner">
+        <div>
+          <span class="step-label">GETTING STARTED</span>
+          <h2 id="how-title">A simpler way to begin.</h2>
+          <p>Complete the sign-up form, choose a strong password, and you're ready for your next step.</p>
+        </div>
+        <a class="secondary-cta" href="#signup">Back to sign up <span aria-hidden="true">↑</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <span class="footer-brand">northstar<span class="brand-period">.</span></span>
+        <p>A fictional workspace created for accessibility research.</p>
+      </div>
+      <nav aria-label="Footer navigation">
+        <ul class="footer-links">
+          <li><button type="button" class="footer-link" data-open-dialog="privacy-dialog">Privacy</button></li>
+          <li><button type="button" class="footer-link" data-open-dialog="terms-dialog">Terms</button></li>
+          <li><a href="#main-content">Back to top</a></li>
+        </ul>
+      </nav>
+      <p class="copyright">© 2026 Northstar Demo</p>
+    </div>
+  </footer>
+
+  <dialog id="terms-dialog" class="info-dialog" aria-labelledby="terms-title">
+    <div class="dialog-header">
+      <h2 id="terms-title">Terms of Service</h2>
+      <button type="button" class="dialog-close" data-close-dialog aria-label="Close terms of service">×</button>
+    </div>
+    <p>This is a fictional sign-up page built for an accessibility research experiment. It does not provide a real service or create an account.</p>
+    <p>Only demonstration data should be entered. Form submissions show a confirmation message and are not stored.</p>
+    <button type="button" class="dialog-action" data-close-dialog>Close</button>
+  </dialog>
+
+  <dialog id="privacy-dialog" class="info-dialog" aria-labelledby="privacy-title">
+    <div class="dialog-header">
+      <h2 id="privacy-title">Privacy Notice</h2>
+      <button type="button" class="dialog-close" data-close-dialog aria-label="Close privacy notice">×</button>
+    </div>
+    <p>This demonstration does not send or store the details entered in the sign-up form. Submitting the form only displays an on-screen confirmation.</p>
+    <p>Password strength is estimated in your browser using the zxcvbn JavaScript library, which is downloaded from a CDN when the page loads. Do not enter a password you use for a real account.</p>
+    <button type="button" class="dialog-action" data-close-dialog>Close</button>
+  </dialog>
+</body>
+</html>
