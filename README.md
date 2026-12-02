@@ -118,7 +118,7 @@ Verify the blinking-animation behavior, visible keyboard focus, and 200% text re
 
 ## Mechanism 3 — Privacy Notice
 
-**Literature inspiration:** Schnell and Roy (2021), *Website Privacy Notification for the Visually Impaired*.
+**Literature inspiration:** Schnell and Roy (2021),[**Website Privacy Notification for the Visually Impaired**](https://ieeexplore.ieee.org/document/9659986) (IEEE SSCI)
 
 **Scenario:** A realistic landing page with navigation, feature cards, a comparison table, a sample early-access form, and a text link named **“Privacy”** in the footer. The link leads to `privacy.html`. Its **label and footer location are realistic design characteristics, not mutations**. The security/privacy mutation deliberately lowers the link's contrast.
 
